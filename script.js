@@ -43,10 +43,11 @@ async function shuffle() {
     document.querySelector('meta[name=theme-color]').content = gnosia ? '#200b12' : '#101a20';
     if (gnosia) {root.classList.add('glitch'); setTimeout(()=>root.classList.remove('glitch'),450);}
     previousId = costume.id;
+    registerArchiveCostume(costume.id, gnosia);
   } catch (err) {
     console.error(err); root.dataset.state = 'idle'; question.hidden = true; intro.hidden = false;
     nameEl.textContent = '検出失敗'; detailEl.textContent = 'もう一度お試しください';
   } finally { busy = false; button.disabled = false; button.removeAttribute('aria-busy'); }
 }
 button.addEventListener('click', shuffle);
-// localStorage等を使わないため、リロードで初期状態に戻ります。
+// 抽選画面はリロードで初期状態に戻ります。図鑑のみ archive.js で保存。

@@ -21,3 +21,70 @@ footer{width:94%;text-align:center;margin-top:auto;padding-top:12cqw;font-size:2
     width: min(100%, 480px, 52svh - 8px);
   }
 }
+
+/* Ver.2.0：図鑑はメイン画面とは独立した配色と横幅で表示 */
+.archive,.archive-detail{--bg:#101a20;--panel:#1b3037;--accent:#79b9bc;--stripe:#284953;--border:#507b80;--glow:#9bdde2;--muted:#42676e;--dim-border:#29454d;--light:#cde7e8;color:var(--accent);background:var(--bg)}
+.archive[data-archive-mode=gnosia],.archive-detail[data-archive-mode=gnosia]{--bg:#200b12;--panel:#3d1420;--accent:#d3394e;--stripe:#652331;--border:#a52b40;--glow:#ff657c;--muted:#8b303f;--dim-border:#54212d;--light:#ff9cab}
+.archive{width:100%;padding:0 0 18px}
+.archive-inner{width:min(100%,480px);margin:auto;container-type:inline-size;padding:0 0 12px}
+.archive-divider{width:94%;margin:0 auto 4cqw;padding-top:3cqw}
+.archive h2{font-size:4.5cqw;font-weight:700;letter-spacing:.17em;text-align:center;margin:0 0 2.4cqw;line-height:1.2}
+.archive-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4%;width:85%;margin:0 auto 3.2cqw}
+.archive-tabs button{position:relative;aspect-ratio:158.396/33.946;background:none;border:0;padding:0;cursor:pointer;font:inherit;color:#79b9bc;opacity:.58;transition:opacity .2s,filter .2s;min-height:44px}
+.archive-tabs button[data-tab=gnosia]{color:#d3394e}
+.archive-tabs button[aria-pressed=true]{opacity:1;filter:drop-shadow(0 0 7px #79b9bc88)}
+.archive-tabs button[data-tab=gnosia][aria-pressed=true]{filter:drop-shadow(0 0 8px #ff657c99)}
+.archive-tabs img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}
+.archive-tabs button>span{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:2.7cqw;letter-spacing:.15em;line-height:1.15}
+.archive-tabs small{font-size:.78em;margin-top:.15em}
+.archive-progress{width:88%;height:1.65cqw;min-height:5px;background:color-mix(in srgb,var(--accent) 18%,var(--bg));margin:0 auto;transform:skewX(-30deg);overflow:hidden}
+#archive-fill{height:100%;background:var(--accent);width:0;transition:width .35s ease}
+.archive-stats{width:88%;margin:1.4cqw auto 2.8cqw;display:flex;justify-content:space-between;font-size:2.7cqw;font-weight:500;letter-spacing:.12em}
+.archive-grid{width:94%;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3.1cqw 2.5cqw}
+.archive-card{position:relative;min-width:0;aspect-ratio:247/332;border:1px solid var(--dim-border);border-radius:2.2cqw;background:var(--panel);color:var(--muted);font:inherit;display:grid;grid-template-rows:12% 70% 18%;align-items:center;justify-items:center;padding:1.4cqw .8cqw .9cqw;letter-spacing:.11em;text-align:center}
+.archive-card.found{color:var(--accent);border-color:var(--border);cursor:pointer}
+.archive-no{font-size:2.7cqw;font-weight:400;white-space:nowrap}
+.archive-picture{width:100%;height:100%;min-height:0;display:grid;place-items:center;font-size:6.2cqw;font-weight:700;line-height:1}
+.archive-picture img{width:100%;height:100%;min-height:0;object-fit:contain;filter:drop-shadow(1px 2px 2px #0005)}
+.archive-name{font-size:2.5cqw;font-weight:700;line-height:1.2;overflow-wrap:anywhere;max-width:100%}
+.archive-new{position:absolute;right:-6%;top:-2%;width:35%;height:auto;z-index:2;pointer-events:none;filter:drop-shadow(0 0 3px color-mix(in srgb,var(--glow) 40%,transparent))}
+.archive-bottom{width:94%;margin:2.5cqw auto 0;display:flex;justify-content:flex-end}
+#archive-top{width:12cqw;min-width:44px;max-width:58px;aspect-ratio:1;border:0;padding:0;background:none;cursor:pointer;filter:drop-shadow(0 0 4px color-mix(in srgb,var(--glow) 40%,transparent));transition:filter .2s}
+#archive-top img{width:100%;height:100%;display:block}
+#archive-top:hover,#archive-top:active{filter:drop-shadow(0 0 8px var(--glow))}
+.archive button:focus-visible,.archive-detail button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#archive-complete,#archive-storage{text-align:center;font-size:13px;letter-spacing:.1em;margin:12px 8px}
+#archive-complete{color:var(--light);text-shadow:0 0 8px var(--glow)}
+.archive footer{margin:0 auto;padding-top:8cqw;font-size:max(10px,2.05cqw);letter-spacing:.07em}
+.archive-detail{position:fixed;max-width:min(90vw,420px);width:100%;max-height:90svh;border:1px solid var(--border);border-radius:12px;text-align:center;padding:24px 18px 20px;overflow:auto}
+.archive-detail::backdrop{background:#000b}
+.archive-detail img{display:block;max-width:100%;height:min(52svh,400px);object-fit:contain;margin:auto}
+.archive-detail h2{font-size:22px;margin:12px 0 4px;color:var(--light)}
+.archive-detail p{font-size:14px;margin:0;overflow-wrap:anywhere}
+#archive-close{position:absolute;right:8px;top:6px;background:none;color:var(--accent);border:0;font:inherit;font-size:26px;width:44px;height:44px;cursor:pointer}
+@media(min-width:700px){
+ .archive-inner{width:min(94%,1000px)}
+ .archive-divider{max-width:440px;padding-top:12px;margin-bottom:20px}.archive-divider .stripe,.archive footer .stripe{height:12px;background-size:auto;background:repeating-linear-gradient(108deg,transparent 0 2px,var(--stripe) 2px 5px,transparent 5px 7px)}
+ .archive h2{font-size:24px;margin-bottom:16px}.archive-tabs{max-width:480px;margin-bottom:20px}.archive-tabs button>span{font-size:16px}
+ .archive-progress,.archive-stats{max-width:880px}.archive-progress{height:8px}.archive-stats{font-size:15px;margin-top:8px;margin-bottom:20px}
+ .archive-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:16px 12px}.archive-card{border-radius:10px;padding:7px 4px 5px}.archive-no{font-size:14px}.archive-picture{font-size:28px}.archive-name{font-size:13px}
+ .archive-bottom{margin-top:18px}.archive footer{max-width:440px;padding-top:35px;font-size:10px}.archive footer p{margin-top:9px}.archive footer .footer-divider{gap:10px;margin-bottom:14px}
+}
+@media(min-width:700px) and (max-width:900px){.archive-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:699px) and (orientation:portrait){.archive-inner{width:min(100%,480px)}}
+/* 旧画面の高さ調整を保持し、図鑑を直下に続ける */
+.lookbook{padding-bottom:0}
+/* 低幅画面でもタブの最小高さで横にはみ出さないようにする */
+.archive-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.archive-tabs button{min-width:0;width:100%}
+
+/* Ver.2.1: 初回解放通知と追従TOP */
+.archive-unlock{width:94%;margin:0 auto 3.2cqw;text-align:center;display:flex;flex-direction:column;gap:.45em;line-height:1.5;color:#d3394e;font-weight:500;font-size:clamp(10px,2.7cqw,14px);letter-spacing:.06em;transition:opacity .65s ease;animation:unlock-glow 2.4s ease-in-out infinite alternate}
+.archive-unlock strong{font-size:1.15em;font-weight:700;letter-spacing:.12em;color:#ff8598}
+.archive-unlock.fading{animation:none;opacity:0}
+@keyframes unlock-glow{from{text-shadow:0 0 2px #ff657c33}to{text-shadow:0 0 11px #ff657c99}}
+.archive-bottom{height:0;margin:0}
+#archive-top{position:fixed;right:max(12px,calc((100vw - 1000px)/2 + 12px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;width:48px;min-width:44px;max-width:58px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease,visibility .25s,filter .2s;background:var(--bg);border-radius:50%}
+#archive-top.is-visible{opacity:1;visibility:visible;pointer-events:auto}
+@media(min-width:700px){#archive-top{width:56px}.archive-unlock{margin-bottom:16px}}
+@media(max-width:699px){#archive-top{right:12px}}

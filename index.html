@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101a20"><title>SHA-MING LOOKBOOK</title><link rel="stylesheet" href="style.css"><script defer src="costumes.js"></script><script defer src="script.js"></script></head>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101a20"><title>SHA-MING LOOKBOOK</title><link rel="stylesheet" href="style.css"><script defer src="costumes.js"></script><script defer src="archive.js"></script><script defer src="script.js"></script></head>
 <body><main class="lookbook" id="lookbook" data-state="idle" data-mode="normal">
 <header><div class="stripe" aria-hidden="true"></div><h1>SHA-MING LOOKBOOK</h1></header>
 <section class="display" aria-label="沙明の衣装表示">
@@ -8,5 +8,24 @@
 </section>
 <section class="info" aria-live="polite" aria-atomic="true"><img class="frame normal" src="assets/ui/frame_normal.svg" alt=""><img class="frame gnosia" src="assets/ui/frame_gnosia.svg" alt=""><div class="info-text"><h2 id="costume-name"></h2><p id="costume-detail"></p></div></section>
 <button id="shuffle" type="button" class="shuffle" aria-label="衣装をシャッフル"><span class="button-art"><img class="normal" src="assets/ui/shuffle_normal.svg" alt=""><img class="gnosia" src="assets/ui/shuffle_gnosia.svg" alt=""></span><span class="shuffle-label">SHUFFLE</span></button>
+
+<div class="glitch-overlay" aria-hidden="true"></div></main>
+<section id="archive" class="archive" data-archive-mode="normal" aria-labelledby="archive-title">
+<div class="archive-inner">
+<div class="footer-divider archive-divider" aria-hidden="true"><i></i><span class="stripe"></span><i></i></div>
+<div id="archive-unlock" class="archive-unlock" role="status" hidden><strong>NEW ARCHIVE UNLOCKED</strong><span>グノーシアver.の衣装アーカイブが解放されました</span></div>
+<div class="archive-tabs" id="archive-tabs" role="group" aria-label="図鑑切り替え" hidden>
+<button type="button" data-tab="normal" aria-pressed="true"><img src="assets/ui/Archive_frame_normal.svg" alt=""><span>NORMAL<small id="normal-count">0/18</small></span></button>
+<button type="button" data-tab="gnosia" aria-pressed="false"><img src="assets/ui/Archive_frame_gnosia.svg" alt=""><span>GNOSIA<small id="gnosia-count">0/18</small></span></button>
+</div>
+<h2 id="archive-title">COSTUME ARCHIVE</h2>
+<div class="archive-progress" role="progressbar" aria-label="衣装データ収集率" aria-valuemin="0" aria-valuemax="18" aria-valuenow="0"><div id="archive-fill"></div></div>
+<div class="archive-stats"><span id="archive-percent">衣装データ収集率：0%</span><span id="archive-count">0/18</span></div>
+<p id="archive-complete" hidden>ALL COSTUMES DETECTED</p>
+<p id="archive-storage" hidden>このブラウザでは収集データを保存できません。</p>
+<div id="archive-grid" class="archive-grid"></div>
+<div class="archive-bottom"><button id="archive-top" type="button" aria-label="トップへ戻る"><img src="assets/ui/TOP_normal.svg" alt="TOP"></button></div>
 <footer><div class="footer-divider" aria-hidden="true"><i></i><span class="stripe"></span><i></i></div><p>Created by 宇　<a href="https://x.com/syaming_to_u" target="_blank" rel="noopener noreferrer">X:@syaming_to_u</a></p><p>本サイトは『グノーシア』の非公式ファンサイトです。<br>公式および権利元とは一切関係ありません。</p></footer>
-<div class="glitch-overlay" aria-hidden="true"></div></main></body></html>
+</div></section>
+<dialog id="archive-detail" class="archive-detail" aria-labelledby="archive-detail-name"><button type="button" id="archive-close" aria-label="閉じる">×</button><img id="archive-detail-image" alt=""><h2 id="archive-detail-name"></h2><p id="archive-detail-text"></p></dialog>
+</body></html>
