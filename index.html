@@ -4,9 +4,9 @@
 <header><div class="stripe" aria-hidden="true"></div><h1>SHA-MING LOOKBOOK</h1></header>
 <section class="display" aria-label="沙明の衣装表示">
 <svg class="display-art" viewBox="0 0 774 808" preserveAspectRatio="none" aria-hidden="true"><g class="grid-lines"><path d="M119 60 V748"/><path d="M176 60 V748"/><path d="M233 60 V748"/><path d="M290 60 V748"/><path d="M347 60 V748"/><path d="M404 60 V748"/><path d="M461 60 V748"/><path d="M518 60 V748"/><path d="M575 60 V748"/><path d="M632 60 V748"/><path d="M65 92 H709"/><path d="M65 148 H709"/><path d="M65 204 H709"/><path d="M65 260 H709"/><path d="M65 316 H709"/><path d="M65 372 H709"/><path d="M65 428 H709"/><path d="M65 484 H709"/><path d="M65 540 H709"/><path d="M65 596 H709"/><path d="M65 652 H709"/><path d="M65 708 H709"/></g><circle class="target" cx="387" cy="404" r="230"/><path class="corners" d="M68 121V62H128 M647 62H706V121 M68 688V746H128 M647 746H706V688"/></svg>
-<p class="intro" id="intro">ランダムな衣装の<br>沙明が<br>出てくるよ！</p><span class="question" id="question" hidden>?</span><img class="character" id="character" alt="" hidden><div class="scanline" aria-hidden="true"></div>
+<p class="intro" id="intro">ランダムな衣装の<br>沙明が<br>出てくるよ！</p><span class="question" id="question" hidden>?</span><img class="character" id="character" alt="" hidden><img id="result-new" class="result-new" alt="NEW!" hidden><div id="result-complete" class="result-complete" role="status" hidden><strong>COMPLETE!</strong><strong>100%</strong><span id="complete-message"></span></div><div class="scanline" aria-hidden="true"></div>
 </section>
-<section class="info" aria-live="polite" aria-atomic="true"><img class="frame normal" src="assets/ui/frame_normal.svg" alt=""><img class="frame gnosia" src="assets/ui/frame_gnosia.svg" alt=""><div class="info-text"><h2 id="costume-name"></h2><p id="costume-detail"></p></div></section>
+<section class="info" aria-live="polite" aria-atomic="true"><img class="frame normal" src="assets/ui/frame_normal.svg" alt=""><img class="frame gnosia" src="assets/ui/frame_gnosia.svg" alt=""><img class="frame secret" src="assets/ui/frame_secret.svg" alt=""><div class="info-text"><h2 id="costume-name"></h2><p id="costume-detail"></p></div></section>
 <button id="shuffle" type="button" class="shuffle" aria-label="衣装をシャッフル"><span class="button-art"><img class="normal" src="assets/ui/shuffle_normal.svg" alt=""><img class="gnosia" src="assets/ui/shuffle_gnosia.svg" alt=""></span><span class="shuffle-label">SHUFFLE</span></button>
 
 <div class="glitch-overlay" aria-hidden="true"></div></main>
@@ -24,8 +24,8 @@
 <p id="archive-complete" hidden>ALL COSTUMES DETECTED</p>
 <p id="archive-storage" hidden>このブラウザでは収集データを保存できません。</p>
 <div id="archive-grid" class="archive-grid"></div>
-<div class="archive-bottom"><button id="archive-top" type="button" aria-label="トップへ戻る"><img src="assets/ui/TOP_normal.svg" alt="TOP"></button></div>
+<div id="secret-section" class="secret-section" hidden></div><div id="reset-area" class="reset-area"><button id="reset-open" type="button"><svg class="reset-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 14 A12 12 0 1 1 7 24 M4 14 L2 7 M4 14 L11 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>RESET ARCHIVE</span></button><div id="reset-confirm" hidden><p id="reset-question"></p><p id="reset-scope"></p><p id="reset-retained" hidden></p><div class="reset-actions"><button id="reset-cancel" type="button">キャンセル</button><button id="reset-apply" type="button">リセットする</button></div></div></div><div class="archive-bottom"><button id="archive-top" type="button" aria-label="トップへ戻る"><img src="assets/ui/TOP_normal.svg" alt="TOP"></button></div>
 <footer><div class="footer-divider" aria-hidden="true"><i></i><span class="stripe"></span><i></i></div><p>Created by 宇　<a href="https://x.com/syaming_to_u" target="_blank" rel="noopener noreferrer">X:@syaming_to_u</a></p><p>本サイトは『グノーシア』の非公式ファンサイトです。<br>公式および権利元とは一切関係ありません。</p></footer>
 </div></section>
 <dialog id="archive-detail" class="archive-detail" aria-labelledby="archive-detail-name"><button type="button" id="archive-close" aria-label="閉じる">×</button><img id="archive-detail-image" alt=""><h2 id="archive-detail-name"></h2><p id="archive-detail-text"></p></dialog>
-</body></html>
+<button id="archive-jump" type="button" aria-label="衣装図鑑へ移動"><img src="assets/ui/Archive_normal.svg" alt="ARCHIVE"></button></body></html>

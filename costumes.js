@@ -127,3 +127,5 @@ const COSTUMES = [
     "gnosia": "assets/gnosia/08_gnosia.png"
   }
 ];
+
+const SECRET_COSTUME = {id:19,name:"上裸",detail:"シークレット衣装",normal:"assets/normal/19_normal.png",secret:"assets/normal/19_normal.png"};
